@@ -164,7 +164,7 @@ An appointment scheduling API with conflict validation and CRUD operations.
 <img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%23ffffff" width="32" height="32" alt="LinkedIn" style="display:inline-block; vertical-align:middle;"/>
 </a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://eaeitalo.github.io/portfolioih/" style="text-decoration:none;">
+<a href="https://eaeitalo.github.io" style="text-decoration:none;">
 <img src="https://api.iconify.design/lucide/globe.svg?color=%23ffffff" width="32" height="32" alt="Portfolio" style="display:inline-block; vertical-align:middle;"/>
 </a>
 
