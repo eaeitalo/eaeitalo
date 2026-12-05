@@ -1,59 +1,151 @@
+
 <div align="center">
- 
-# 💻
 
-### Hey there, I'm Italo!  
-**Java Backend Developer** | **Spring** | **PostgreSQL**  | **Microservices**
+<!-- ANIMATED PIXEL STUDIO ROOM -->
+<img src="./assets/pixel-studio-room.gif" width="100%" alt="Italo Henrique's animated pixel art workspace">
 
-_"Building robust systems one line at a time"_  
+<br>
 
-<img src="https://github.com/user-attachments/assets/b1af1fc6-a2b8-460c-ba66-3f0ecf86f525" width="450px" style="border-radius: 9px; box-shadow: 0 3px 7px rgba(0,0,0,0.1);">
+<!-- BATMAN GIF -->
+<img src="https://github.com/user-attachments/assets/b1af1fc6-a2b8-460c-ba66-3f0ecf86f525" width="125" alt="Batman animation">
+
+# ITALO HENRIQUE
+
+### BACKEND DEVELOPER
+
+**Java | Spring Boot | REST APIs | PostgreSQL**
+
+Building systems, exploring ideas and turning projects into reality.
 
 </div>
 
-### 🛠️ My Backend Journey  
-- Self-taught Java specialist  
-- Focused on Spring Boot and database architecture  
-- Creating practical solutions through projects  
-- Open to junior developer opportunities  
+---
 
-### 🌐 Connect  
-<a href="https://linkedin.com/in/eaeitalo"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://instagram.com/eaeitalo"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+## About Me
 
-### 🧰 Tech Stack
+I'm a **Backend Developer focused on Java and Spring Boot**, interested in building robust applications, designing REST APIs, working with databases and exploring software architecture.
 
-<table>
-<tr>
-<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40"/></td>
-<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"/></td>
-<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/></td>
-<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40"/></td>
-<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40"/></td>
-<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/></td>
-<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="40" height="40"/></td>
-<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40"/></td>
-<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="40" height="40"/></td>
-<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40"/></td>
-</tr>
-</table>
+I also work with frontend technologies, which allows me to understand and develop applications across different layers.
 
-### 🚀 Featured Project  
-[**ATM Simulator**](https://github.com/eaeitalo/ATM-Simulator)  
-`Java` `JDBC` `Clean Code`  
-Complete banking system implementation 
-
-[**Social Midia API**](https://github.com/eaeitalo/social-media-api)  
-`Java` `Spring Boot` `JWT` `PostgreSQL` `H2` `REST API` `Clean Code` `Tests`  
-RESTful API for social media platforms
-
-[**Appointment Scheduler**](https://github.com/eaeitalo/agendador-horarios)  
-`Java` `Spring Boot`  `H2` `Clean Code`                                                                                                                                                                                                                 
-Complete appointment scheduling API
-
-[**OrderFlow**](https://github.com/eaeitalo/OrderFlow)  
-`Java` `Spring Boot` `AWS`  `H2` `Clean Code` 
-Complete order processing API developed with Java Spring Boot integrated with AWS SQS for asynchronous messaging
+Currently developing **CERTAMEN**, an esports competition management platform.
 
 ---
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=eaeitalo&theme=dark&background=0D1117&border=58A6FF&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF)
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### CERTAMEN
+
+**Esports Competition Management Platform**
+
+A platform designed to connect players, teams, organizers and communities through competitive gaming.
+
+`Java` `Spring Boot` `Next.js` `TypeScript`
+
+</td>
+<td width="50%" valign="top">
+
+### Social Media API
+
+A RESTful social media backend featuring users, posts, interactions, feeds and asynchronous notifications.
+
+`Java` `Spring Boot` `PostgreSQL` `RabbitMQ`
+
+[View Repository](https://github.com/eaeitalo/social-media-api)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### OrderFlow
+
+An order processing API using asynchronous messaging and event-driven integration.
+
+`Java` `Spring Boot` `AWS SQS` `H2`
+
+[View Repository](https://github.com/eaeitalo/OrderFlow)
+
+</td>
+<td width="50%" valign="top">
+
+### Appointment Scheduler
+
+An appointment scheduling API with conflict validation and CRUD operations.
+
+`Java` `Spring Boot` `JPA` `H2`
+
+[View Repository](https://github.com/eaeitalo/agendador-horarios)
+
+</td>
+</tr>
+</table>
+
+---
+
+## Tech Stack
+
+### Backend — Main Focus
+
+<p align="left">
+<img src="https://api.iconify.design/devicon-plain/java.svg?color=%23ffffff" width="42" height="42" alt="Java"/>
+<img src="https://api.iconify.design/simple-icons/python.svg?color=%23ffffff" width="42" height="42" alt="Python"/>
+<img src="https://api.iconify.design/simple-icons/spring.svg?color=%23ffffff" width="42" height="42" alt="Spring"/>
+<img src="https://api.iconify.design/simple-icons/hibernate.svg?color=%23ffffff" width="42" height="42" alt="Hibernate"/>
+<img src="https://api.iconify.design/simple-icons/apachemaven.svg?color=%23ffffff" width="42" height="42" alt="Maven"/>
+</p>
+
+### Databases, Cloud & Messaging
+
+<p align="left">
+<img src="https://api.iconify.design/simple-icons/postgresql.svg?color=%23ffffff" width="42" height="42" alt="PostgreSQL"/>
+<img src="https://api.iconify.design/simple-icons/mongodb.svg?color=%23ffffff" width="42" height="42" alt="MongoDB"/>
+<img src="https://api.iconify.design/simple-icons/amazonaws.svg?color=%23ffffff" width="48" height="42" alt="Amazon Web Services"/>
+<img src="https://api.iconify.design/simple-icons/rabbitmq.svg?color=%23ffffff" width="42" height="42" alt="RabbitMQ"/>
+</p>
+
+`AWS SQS` · `Cloud Services` · `Asynchronous Messaging`
+
+### Frontend — Additional Skills
+
+<p align="left">
+<img src="https://api.iconify.design/simple-icons/html5.svg?color=%23ffffff" width="42" height="42" alt="HTML5"/>
+<img src="https://api.iconify.design/devicon-plain/css3.svg?color=%23ffffff" width="42" height="42" alt="CSS3"/>
+<img src="https://api.iconify.design/simple-icons/javascript.svg?color=%23ffffff" width="42" height="42" alt="JavaScript"/>
+<img src="https://api.iconify.design/simple-icons/typescript.svg?color=%23ffffff" width="42" height="42" alt="TypeScript"/>
+<img src="https://api.iconify.design/simple-icons/react.svg?color=%23ffffff" width="42" height="42" alt="React"/>
+<img src="https://api.iconify.design/simple-icons/nextdotjs.svg?color=%23ffffff" width="42" height="42" alt="Next.js"/>
+</p>
+
+### Tools & Environment
+
+<p align="left">
+<img src="https://api.iconify.design/simple-icons/git.svg?color=%23ffffff" width="42" height="42" alt="Git"/>
+<img src="https://api.iconify.design/simple-icons/github.svg?color=%23ffffff" width="42" height="42" alt="GitHub"/>
+<img src="https://api.iconify.design/simple-icons/docker.svg?color=%23ffffff" width="42" height="42" alt="Docker"/>
+<img src="https://api.iconify.design/simple-icons/intellijidea.svg?color=%23ffffff" width="42" height="42" alt="IntelliJ IDEA"/>
+<img src="https://api.iconify.design/simple-icons/visualstudiocode.svg?color=%23ffffff" width="42" height="42" alt="VS Code"/>
+</p>
+
+---
+
+## Let's Connect
+
+<div align="center">
+
+<a href="https://linkedin.com/in/eaeitalo" style="text-decoration:none;">
+<img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%23ffffff" width="32" height="32" alt="LinkedIn" style="display:inline-block; vertical-align:middle;"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://eaeitalo.github.io/portfolioih/" style="text-decoration:none;">
+<img src="https://api.iconify.design/lucide/globe.svg?color=%23ffffff" width="32" height="32" alt="Portfolio" style="display:inline-block; vertical-align:middle;"/>
+</a>
+
+<br><br>
+
+*Always learning. Always building.*
+
+</div>
