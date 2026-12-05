@@ -1,26 +1,18 @@
-
 <div align="center">
 
-<!-- ANIMATED PIXEL STUDIO ROOM -->
-<img src="./pixel-studio-room-batman-frame-complete-enhanced.gif" width="100%" alt="Italo Henrique's animated pixel art workspace">
-
-<br>
-
-<!-- BATMAN GIF -->
-
-# ITALO HENRIQUE
-
-### BACKEND DEVELOPER
-
-**Java | Spring Boot | REST APIs | PostgreSQL**
-
-Building systems, exploring ideas and turning projects into reality.
+<img src="https://raw.githubusercontent.com/eaeitalo/eaeitalo/main/pixel-studio-room-batman-fullhd%20%281%29.gif" width="100%" alt="Italo Henrique's animated pixel art workspace">
 
 </div>
 
 ---
 
-## About Me
+<table width="100%" border="0" cellpadding="16" cellspacing="0">
+<tr>
+<td valign="middle">
+
+<img src="./assets/headings/about.svg" height="22" alt="About">
+
+<h2>Italo Henrique</h2>
 
 I'm a **Backend Developer focused on Java and Spring Boot**, interested in building robust applications, designing REST APIs, working with databases and exploring software architecture.
 
@@ -28,9 +20,18 @@ I also work with frontend technologies, which allows me to understand and develo
 
 Currently developing **CERTAMEN**, an esports competition management platform.
 
+<p><code>Backend Development</code> · <code>Java</code> · <code>Spring Boot</code> · <code>Python</code></p>
+
+</td>
+<td width="150" align="center" valign="middle">
+<img src="./assets/avatar/italo-pixel-avatar.png" width="120" alt="Italo Henrique pixel art portrait">
+</td>
+</tr>
+</table>
+
 ---
 
-## Featured Projects
+<p><img src="./assets/headings/featured-projects.svg" height="22" alt="Featured Projects"></p>
 
 <table>
 <tr>
@@ -85,7 +86,7 @@ An appointment scheduling API with conflict validation and CRUD operations.
 
 ---
 
-## Tech Stack
+<p><img src="./assets/headings/tech-stack.svg" height="22" alt="Tech Stack"></p>
 
 ### Backend — Main Focus
 
@@ -131,7 +132,31 @@ An appointment scheduling API with conflict validation and CRUD operations.
 
 ---
 
-## Let's Connect
+---
+
+<table width="100%" border="0" cellpadding="16" cellspacing="0">
+<tr>
+<td>
+
+<img src="./assets/headings/activity.svg" height="22" alt="Activity">
+
+<p align="center">
+<a href="https://github.com/eaeitalo">
+<img src="https://ghchart.rshah.org/78B7FF/eaeitalo" width="100%" alt="GitHub contribution activity for eaeitalo">
+</a>
+</p>
+
+<p align="right">
+<img src="./assets/activity-legend.svg" height="28" alt="Contribution intensity from less to more">
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+<p><img src="./assets/headings/lets-connect.svg" height="22" alt="Let's Connect"></p>
 
 <div align="center">
 
