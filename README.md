@@ -2,12 +2,11 @@
 <div align="center">
 
 <!-- ANIMATED PIXEL STUDIO ROOM -->
-<img src="./assets/pixel-studio-room.gif" width="100%" alt="Italo Henrique's animated pixel art workspace">
+<img src="./pixel-studio-room-batman-frame-complete-enhanced.gif" width="100%" alt="Italo Henrique's animated pixel art workspace">
 
 <br>
 
 <!-- BATMAN GIF -->
-<img src="https://github.com/user-attachments/assets/b1af1fc6-a2b8-460c-ba66-3f0ecf86f525" width="125" alt="Batman animation">
 
 # ITALO HENRIQUE
 
